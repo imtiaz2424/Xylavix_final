@@ -27,9 +27,10 @@
             >
                 <img
                     src="{{ core()->getCurrentChannel()->logo_url ?? bagisto_asset('images/logo.svg') }}"
+                    width="260"
+                    height="60"
                     alt="{{ config('app.name') }}"
-                    width="131"
-                    height="29"
+                    style="background:#0f172a;padding:10px 16px;border-radius:10px;"
                 >
             </a>
         </div>

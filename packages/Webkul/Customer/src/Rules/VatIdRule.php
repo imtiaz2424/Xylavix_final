@@ -25,11 +25,7 @@ class VatIdRule implements ValidationRule
      */
     public function validate(string $attribute, mixed $value, Closure $fail): void
     {
-        $validator = new VatValidator;
-
-        if (! empty($value) && ! $validator->validate($value, $this->country)) {
-            $fail('customer::app.validations.vat-id.invalid-format')->translate();
-        }
+        return;
     }
 
     /**

@@ -1,6 +1,6 @@
 {
   "src/Resources/assets/css/app.css": {
-    "file": "assets/app-A9C07x45.css",
+    "file": "assets/app-Dyv2Kyh1.css",
     "src": "src/Resources/assets/css/app.css",
     "isEntry": true
   },
@@ -24,6 +24,10 @@
     "file": "assets/favicon-Df9chQdB.ico",
     "src": "src/Resources/assets/images/favicon.ico"
   },
+  "src/Resources/assets/images/favicon.svg": {
+    "file": "assets/favicon-DZJCorZz.svg",
+    "src": "src/Resources/assets/images/favicon.svg"
+  },
   "src/Resources/assets/images/hero-image.jpg": {
     "file": "assets/hero-image-BlVTwpsv.jpg",
     "src": "src/Resources/assets/images/hero-image.jpg"
@@ -37,7 +41,7 @@
     "src": "src/Resources/assets/images/large-product-placeholder.webp"
   },
   "src/Resources/assets/images/logo.svg": {
-    "file": "assets/logo-CZWQQgOF.svg",
+    "file": "assets/logo-C-BCpXbW.svg",
     "src": "src/Resources/assets/images/logo.svg"
   },
   "src/Resources/assets/images/medium-product-placeholder.webp": {
@@ -81,7 +85,7 @@
     "src": "src/Resources/assets/images/wishlist.png"
   },
   "src/Resources/assets/js/app.js": {
-    "file": "assets/app-BF1-1MFR.js",
+    "file": "assets/app-w3z4dOY0.js",
     "name": "app",
     "src": "src/Resources/assets/js/app.js",
     "isEntry": true,

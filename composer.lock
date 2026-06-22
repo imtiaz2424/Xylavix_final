@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "dee781f724d2a6a876d8a2322b32a2ed",
+    "content-hash": "0a7c5921159ce46e12990000739ca28a",
     "packages": [
         {
             "name": "astrotomic/laravel-translatable",
@@ -4341,6 +4341,52 @@
                 "source": "https://github.com/Masterminds/html5-php/tree/2.9.0"
             },
             "time": "2024-03-31T07:05:07+00:00"
+        },
+        {
+            "name": "mmrtonmoybd/sslcommerz",
+            "version": "v2.2",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/mmrtonmoybd/Bagisto-Sslcommerz-Payment-Gateway.git",
+                "reference": "15542e9d2883d07c493f83547bf112d9fee6805e"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/mmrtonmoybd/Bagisto-Sslcommerz-Payment-Gateway/zipball/15542e9d2883d07c493f83547bf112d9fee6805e",
+                "reference": "15542e9d2883d07c493f83547bf112d9fee6805e",
+                "shasum": ""
+            },
+            "type": "library",
+            "extra": {
+                "laravel": {
+                    "aliases": [],
+                    "providers": [
+                        "Mmrtonmoybd\\Sslcommerz\\Providers\\SslcommerzServiceProvider"
+                    ]
+                }
+            },
+            "autoload": {
+                "psr-4": {
+                    "Mmrtonmoybd\\Sslcommerz\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Moshiur Rahman Tonmoy",
+                    "email": "rmedha037@gmail.com"
+                }
+            ],
+            "description": "Sslcommerz payment gateway for bagisto laravel ecommerce open source platform.",
+            "support": {
+                "issues": "https://github.com/mmrtonmoybd/Bagisto-Sslcommerz-Payment-Gateway/issues",
+                "source": "https://github.com/mmrtonmoybd/Bagisto-Sslcommerz-Payment-Gateway/tree/v2.2"
+            },
+            "abandoned": true,
+            "time": "2025-07-19T20:23:04+00:00"
         },
         {
             "name": "mobiledetect/mobiledetectlib",
@@ -14242,7 +14288,7 @@
     ],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": [],
+    "stability-flags": {},
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
@@ -14256,6 +14302,6 @@
         "ext-pdo_mysql": "*",
         "ext-tokenizer": "*"
     },
-    "platform-dev": [],
-    "plugin-api-version": "2.3.0"
+    "platform-dev": {},
+    "plugin-api-version": "2.9.0"
 }
